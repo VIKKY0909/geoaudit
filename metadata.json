@@ -1,0 +1,6 @@
+{
+  "name": "GeoAudit",
+  "description": "Premium automation and performance marketing agency delivering rapid web solutions, social media management, AI voice agents, and SEO/AEO optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
